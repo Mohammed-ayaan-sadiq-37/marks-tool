@@ -5,9 +5,9 @@ MARKS = [72, 65, 88, 91, 54]
 def main():
     settings = load_env()
     print(settings["APP_NAME"])
-    Print("count  :", len(MARKS))
+    print("count  :", len(MARKS))
     print("Average:", average(MARKS))
-    print("Highest:", highest(NARKS))
+    print("Highest:", highest(MARKS))
 if __name__ == "__main__":
   main()
 
